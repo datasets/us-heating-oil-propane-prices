@@ -337,8 +337,8 @@
               "fontWeight": 600,
               "color": "#111827",
               "align": "center",
-              "dx": 0,
-              "dy": -22
+              "dx": -6,
+              "dy": -32
             },
             "encoding": {
               "x": {

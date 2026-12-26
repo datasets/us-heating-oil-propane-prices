@@ -5,7 +5,7 @@ Heating oil for US homes hit a record $6.23 a gallon in October 2026. By 21 Dece
 - **The October 2026 price is a record in dollars, not after inflation.** The old high, $5.90 in November 2022, is about $6.70 in October 2026 money.
 - **Prices jumped in March 2026**, from $4.27 to $5.09 a gallon in one week.
 - **Propane moved much less.** It was $2.82 on 21 December 2026, 28 cents more than a year before. Its record is $4.01, in January 2014.
-- **Where you live matters most for propane.** A gallon cost $5.19 in Florida and $1.77 in Iowa in the week of 21 December 2026.
+- **Where you live matters most for propane.** A gallon cost $5.18 in Florida and $1.77 in Iowa in the week of 21 December 2026.
 
 ## Data
 
