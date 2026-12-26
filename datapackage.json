@@ -1,7 +1,7 @@
 {
   "name": "us-heating-oil-propane-prices",
   "title": "US Heating Oil and Propane Prices, Weekly by State",
-  "description": "Heating oil for US homes hit a record $6.23 a gallon in October 2026, and was $4.76 by 21 December, still $1.11 more than a year before. Weekly winter prices of heating oil and propane since 1990, by region and state.",
+  "description": "Heating oil for US homes hit a record $6.23 a gallon in October 2026, and was $4.76 by 21 December, still $1.11 more than a year before. Winter prices of heating oil and propane since 1990, by region and state.",
   "keywords": [
     "heating oil prices",
     "propane prices",
@@ -63,17 +63,17 @@
           {
             "name": "week",
             "type": "date",
-            "description": "Monday of the week. October to March only, with a few summer weeks in the early years."
+            "description": "Monday of the week. Mostly October to March; see the README for gaps."
           },
           {
             "name": "heating_oil_usd_per_gallon",
             "type": "number",
-            "description": "Home heating oil, delivered, US dollars per gallon, before tax."
+            "description": "Home heating oil, delivered, US dollars per gallon, before tax and discounts."
           },
           {
             "name": "propane_usd_per_gallon",
             "type": "number",
-            "description": "Propane for homes, delivered, US dollars per gallon, before tax."
+            "description": "Propane for homes, delivered, US dollars per gallon, before tax and discounts."
           }
         ]
       }
@@ -108,12 +108,12 @@
           {
             "name": "heating_oil_usd_per_gallon",
             "type": "number",
-            "description": "Home heating oil, delivered, US dollars per gallon, before tax."
+            "description": "Home heating oil, delivered, US dollars per gallon, before tax and discounts."
           },
           {
             "name": "propane_usd_per_gallon",
             "type": "number",
-            "description": "Propane for homes, delivered, US dollars per gallon, before tax."
+            "description": "Propane for homes, delivered, US dollars per gallon, before tax and discounts."
           }
         ]
       }
@@ -123,7 +123,7 @@
     {
       "name": "prices",
       "title": "US heating oil hit a record $6.23 a gallon in October 2026, then fell to $4.76 by 21 December",
-      "description": "Average price for homes, US dollars a gallon, before tax and not adjusted for inflation, since 2000. Collected from October to March; the line joins one winter to the next.",
+      "description": "Average price for homes, US dollars a gallon, before tax and discounts and not adjusted for inflation, since 2000. Mostly winter prices; the line joins one winter to the next.",
       "resources": [
         "us-weekly"
       ],
@@ -533,7 +533,7 @@
     {
       "name": "states",
       "title": "Propane cost nearly three times as much in Florida as in Iowa in December 2026",
-      "description": "The six dearest and six cheapest of the 38 states with a price, US dollars a gallon, week of 21 December 2026, before tax.",
+      "description": "The six dearest and six cheapest of the 38 states with a price, US dollars a gallon, week of 21 December 2026, before tax and discounts.",
       "resources": [
         "by-area-weekly"
       ],

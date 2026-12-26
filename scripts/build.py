@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""US home heating oil and propane prices, every winter week since 1990, by state, from the US Energy Information Administration.
+"""US home heating oil and propane prices, in winter since 1990, by state, from the US Energy Information Administration.
 
 pip install xlrd==2.0.1
 python3 scripts/build.py            fetch, save in archive/, build data/
