@@ -29170,20 +29170,20 @@ week,area,level,heating_oil_usd_per_gallon,propane_usd_per_gallon
 2026-12-14,Vermont,state,4.672,3.886
 2026-12-14,Virginia,state,4.950,3.753
 2026-12-14,Wisconsin,state,4.136,2.150
-2026-12-21,Central Atlantic,region,4.884,3.698
-2026-12-21,East Coast,region,4.783,3.777
+2026-12-21,Central Atlantic,region,4.884,3.703
+2026-12-21,East Coast,region,4.785,3.778
 2026-12-21,Gulf Coast,region,,3.146
-2026-12-21,Lower Atlantic,region,4.780,3.763
-2026-12-21,Midwest,region,4.135,2.299
-2026-12-21,New England,region,4.679,3.899
+2026-12-21,Lower Atlantic,region,4.780,3.758
+2026-12-21,Midwest,region,4.153,2.299
+2026-12-21,New England,region,4.683,3.899
 2026-12-21,Rocky Mountain,region,,2.525
 2026-12-21,Alabama,state,,3.709
 2026-12-21,Arkansas,state,,2.739
 2026-12-21,Colorado,state,,2.530
-2026-12-21,Connecticut,state,4.464,4.341
-2026-12-21,Delaware,state,5.206,3.992
-2026-12-21,Florida,state,,5.185
-2026-12-21,Georgia,state,,3.324
+2026-12-21,Connecticut,state,4.474,4.341
+2026-12-21,Delaware,state,5.206,4.034
+2026-12-21,Florida,state,,5.184
+2026-12-21,Georgia,state,,3.332
 2026-12-21,Idaho,state,,2.722
 2026-12-21,Illinois,state,,2.054
 2026-12-21,Indiana,state,4.052,2.772
@@ -29191,18 +29191,18 @@ week,area,level,heating_oil_usd_per_gallon,propane_usd_per_gallon
 2026-12-21,Kansas,state,,2.314
 2026-12-21,Kentucky,state,4.443,2.793
 2026-12-21,Maine,state,4.710,3.609
-2026-12-21,Maryland,state,5.018,3.975
-2026-12-21,Massachusetts,state,4.823,3.726
-2026-12-21,Michigan,state,4.012,2.499
+2026-12-21,Maryland,state,5.018,3.997
+2026-12-21,Massachusetts,state,4.827,3.726
+2026-12-21,Michigan,state,4.146,2.499
 2026-12-21,Minnesota,state,4.248,2.171
 2026-12-21,Mississippi,state,,3.225
 2026-12-21,Missouri,state,,2.321
 2026-12-21,Montana,state,,2.397
 2026-12-21,Nebraska,state,3.839,1.821
 2026-12-21,New Hampshire,state,4.743,3.894
-2026-12-21,New Jersey,state,5.004,4.101
-2026-12-21,New York,state,5.034,3.817
-2026-12-21,North Carolina,state,4.731,3.747
+2026-12-21,New Jersey,state,5.007,4.101
+2026-12-21,New York,state,5.033,3.818
+2026-12-21,North Carolina,state,4.731,3.731
 2026-12-21,North Dakota,state,,1.841
 2026-12-21,Ohio,state,4.240,2.855
 2026-12-21,Oklahoma,state,,2.490
@@ -29214,4 +29214,49 @@ week,area,level,heating_oil_usd_per_gallon,propane_usd_per_gallon
 2026-12-21,Utah,state,,2.546
 2026-12-21,Vermont,state,4.636,3.884
 2026-12-21,Virginia,state,4.817,3.767
-2026-12-21,Wisconsin,state,3.995,2.166
+2026-12-21,Wisconsin,state,3.990,2.166
+2026-12-28,Central Atlantic,region,4.831,3.738
+2026-12-28,East Coast,region,4.737,3.820
+2026-12-28,Gulf Coast,region,,3.166
+2026-12-28,Lower Atlantic,region,4.698,3.794
+2026-12-28,Midwest,region,4.096,2.317
+2026-12-28,New England,region,4.642,3.958
+2026-12-28,Rocky Mountain,region,,2.553
+2026-12-28,Alabama,state,,3.737
+2026-12-28,Arkansas,state,,2.768
+2026-12-28,Colorado,state,,2.568
+2026-12-28,Connecticut,state,4.427,4.429
+2026-12-28,Delaware,state,5.168,4.034
+2026-12-28,Florida,state,,5.201
+2026-12-28,Georgia,state,,3.362
+2026-12-28,Idaho,state,,2.758
+2026-12-28,Illinois,state,,2.064
+2026-12-28,Indiana,state,4.049,2.789
+2026-12-28,Iowa,state,3.945,1.793
+2026-12-28,Kansas,state,,2.317
+2026-12-28,Kentucky,state,4.502,2.800
+2026-12-28,Maine,state,4.686,3.670
+2026-12-28,Maryland,state,4.873,4.085
+2026-12-28,Massachusetts,state,4.790,3.834
+2026-12-28,Michigan,state,4.040,2.525
+2026-12-28,Minnesota,state,4.170,2.218
+2026-12-28,Mississippi,state,,3.224
+2026-12-28,Missouri,state,,2.328
+2026-12-28,Montana,state,,2.411
+2026-12-28,Nebraska,state,3.754,1.841
+2026-12-28,New Hampshire,state,4.680,3.913
+2026-12-28,New Jersey,state,4.948,4.121
+2026-12-28,New York,state,5.002,3.865
+2026-12-28,North Carolina,state,4.591,3.757
+2026-12-28,North Dakota,state,,1.845
+2026-12-28,Ohio,state,4.209,2.863
+2026-12-28,Oklahoma,state,,2.490
+2026-12-28,Pennsylvania,state,4.482,3.307
+2026-12-28,Rhode Island,state,4.774,4.088
+2026-12-28,South Dakota,state,,1.970
+2026-12-28,Tennessee,state,,3.432
+2026-12-28,Texas,state,,3.261
+2026-12-28,Utah,state,,2.557
+2026-12-28,Vermont,state,4.615,3.923
+2026-12-28,Virginia,state,4.778,3.829
+2026-12-28,Wisconsin,state,3.923,2.190
